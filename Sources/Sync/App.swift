@@ -160,7 +160,6 @@ struct Dashboard: View {
   var overview: some View {
     Group {
       VStack(alignment: .leading, spacing: 9) {
-        Label("Let That Sync In", systemImage: "drop.fill").font(.headline)
         Text(
           m.config.drives.isEmpty
             ? "Choose your first drive"
